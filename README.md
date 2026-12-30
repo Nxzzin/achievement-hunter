@@ -1,9 +1,6 @@
 # Achievement Hunter
 ### Interactive Steam achievement guide for Windows
 
-> [!IMPORTANT]
-> **This app is private for now.** The files in Releases are encrypted and only work for invited users. There is no public download yet.
-
 # What it does
 ### Guides
 - Lists every achievement of a Steam game with its rarity, type and estimated difficulty
